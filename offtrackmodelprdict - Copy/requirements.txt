@@ -1,0 +1,7 @@
+flask>=3.0
+flask-cors>=4.0
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+yfinance>=0.2          # optional: live data
+lightgbm>=4.3          # optional: better predictions (falls back to Ridge)
